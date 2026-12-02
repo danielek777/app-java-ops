@@ -2,12 +2,12 @@ pipeline {
     agent any
     tools {
         // Użyj wersji JDK o nazwie "Java 21" skonfigurowanej w Jenkins
-        jdk 'Java'
+        jdk 'java'
     }
 
     environment {
         // Definiowanie JAVA_HOME może być opcjonalne, zależnie od konfiguracji Jenkinsa
-        JAVA_HOME = tool 'Java'
+        JAVA_HOME = tool 'java'
     }
     stages {
         stage('Checkout') {
